@@ -57,7 +57,7 @@ sources:
       README.md found, it is first presented publicly, as a proved theorem,
       by the package from which this repository was made, the folder
       solved/parking-staircase of the repository MegasKomnenos/do-math
-      (commit 02cd0e69b53401f1ba99de27295edaf9cced32ee), which holds the
+      (commit f70448b977718d449348874d98098e6e803d1299), which holds the
       same proof on stable Lean together with written records of its public
       declarations and an unrefereed paper, and by this formalization. That
       the staircase is new is not established. The second compared theorem,
@@ -128,9 +128,9 @@ sources:
       convergence in distribution and compares no two neighbouring entries
       of a row, so it decides neither theorem. The proof does not use it.
   - title: "Unimodality of the number of parking functions with a given maximum displacement"
-    id: "https://github.com/MegasKomnenos/do-math/tree/02cd0e69b53401f1ba99de27295edaf9cced32ee/solved/parking-unimodality"
+    id: "https://github.com/MegasKomnenos/do-math/tree/f70448b977718d449348874d98098e6e803d1299/solved/parking-unimodality"
     type: other
-    location: "paper/paper.pdf, 143 pages, in the folder solved/parking-unimodality of MegasKomnenos/do-math at commit 02cd0e69b53401f1ba99de27295edaf9cced32ee"
+    location: "paper/paper.pdf, 143 pages, in the folder solved/parking-unimodality of MegasKomnenos/do-math at commit f70448b977718d449348874d98098e6e803d1299"
     relationship: other
     note: >-
       Unrefereed paper of the same project, written by AI sessions. It
@@ -315,6 +315,7 @@ review:
   reviewers:
     - "AI review sessions of the research system (Claude Opus 5 family)"
     - "AI agent sessions that compared the written records of the staircase modules with the Lean and had written none of them"
+    - "Jaehyoung Kim (the two Lean statements only)"
   notes: >-
     A review session of the research system accepted the run's Lean proof
     of the staircase before it was published in the run's library. The
@@ -324,9 +325,9 @@ review:
     the staircase modules, which state every public declaration of these
     modules in words, was compared with the Lean, statement by statement
     and proof by proof, by an AI session that had not written it. Human
-    review, limited to the statements: a person has read the two Lean
-    statements, with the definitions they use, against the statements in
-    words. No person has reviewed the proof, and no person has refereed the
+    review, limited to the statements: Jaehyoung Kim, the maintainer,
+    read the two Lean statements in Challenge.lean, with the definitions
+    they use, against the statements in words. No person has reviewed the proof, and no person has refereed the
     mathematics.
 
 alignment:
